@@ -4,8 +4,8 @@ Personal academic website for Helen Ramsay, PhD Candidate in the School of Publi
 
 The website includes:
 
-Research profile
-Curriculum Vitae
+Research profile <br>
+Curriculum Vitae <br?>
 Professional links
 
 Built with Astro and hosted on GitHub Pages.
